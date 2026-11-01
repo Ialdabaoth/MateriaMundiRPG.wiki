@@ -32,7 +32,7 @@
 
 ***
 
-**[Compendium](Compendium)**
+**[Materia Mundi Compendium](Compendium)**
 
 *Player's Guide*
 - [Introduction](Introduction)
