@@ -2,8 +2,8 @@
 
 Welcome to the Materia Mundi SRD wiki! It holds two rulesets:
 
-- **[E9 System Reference Handbook](E9)**: the free, open rules core (CC BY-SA 4.0). Two kinds of dice, abilities from −3 to +3, d20 attacks and saves, d6 talent checks, and nine levels. Its pages are named `E9-…`.
-- **[Materia Mundi: Compendium](Compendium)**: the full game built on E9, with eleven classes, the Panoply of gear and magic items, arcane spells, miracles, dweomers and glamours, a Bestiary, the Referee's Guide and the appendix tables.
+- **[E9 System Reference Handbook](E9)**: the free, open rules core (CC BY-SA 4.0). Two kinds of dice, abilities from −3 to +3, d20 attacks and saves, d6 talent checks, and nine levels.
+- **[Materia Mundi: Compendium](Compendium)**: A full game built on E9, with eleven classes, gear and magic items, arcane spells, divine miracles, primal glamours, and dweomer enchantments, a Bestiary, Referee's Guide, and appendix tables.
 
 ## Quick links
 
