@@ -11,10 +11,10 @@ The four basic classes are one fighter class, one expert class, and two magic-us
 
 | Class | Group | Prime ability | Hit die | Page |
 |---|---|---|---|---|
-| Fighter | Fighter | Strength | d6+Con+2 | [[Fighter|E9-Fighter]] |
-| Expert | Expert | Dexterity | d6+Con | [[Expert|E9-Expert]] |
-| Wizard | Magic-user (arcane) | Intelligence | d6+Con | [[Wizard|E9-Wizard]] |
-| Priest | Magic-user (divine) | Charisma | d6+Con | [[Priest|E9-Priest]] |
+| Fighter | Fighter | Strength | d6+Con+2 | [[E9-Fighter]] |
+| Expert | Expert | Dexterity | d6+Con | [[E9-Expert]] |
+| Wizard | Magic-user (arcane) | Intelligence | d6+Con | [[E9-Wizard]] |
+| Priest | Magic-user (divine) | Charisma | d6+Con | [[E9-Priest]] |
 
 ## Hit Points
 
