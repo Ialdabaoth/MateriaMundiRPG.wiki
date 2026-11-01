@@ -12,10 +12,10 @@
 - [Talents](E9-Talents)
 - [Rolls](E9-Rolls)
 - [Classes](E9-Classes)
-- [Fighter](E9-Fighter)
-- [Expert](E9-Expert)
-- [Wizard](E9-Wizard)
-- [Priest](E9-Priest)
+  - [Fighter](E9-Fighter)
+  - [Expert](E9-Expert)
+  - [Wizard](E9-Wizard)
+  - [Priest](E9-Priest)
 - [Advancement](E9-Advancement)
 
 *Adventuring*
@@ -23,14 +23,14 @@
 - [Exploration](E9-Exploration)
 - [Social Encounters](E9-Social-Encounters)
 - [Resting and Healing](E9-Resting-and-Healing)
+- [Combat Encounters](E9-Combat)
+  - [Armor and Shields](E9-Armor-and-Shields)
+  - [Weapons](E9-Weapons)
+  - [Encumbrance](E9-Encumbrance)
+  - [Damage](E9-Damage)
+  - [Conditions](E9-Conditions)
 
-*Combat*
-- [Combat](E9-Combat)
-- [Armor and Shields](E9-Armor-and-Shields)
-- [Weapons](E9-Weapons)
-- [Encumbrance](E9-Encumbrance)
-- [Damage](E9-Damage)
-- [Conditions](E9-Conditions)
+***
 
 **[Compendium](Compendium)**
 
